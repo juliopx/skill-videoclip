@@ -1,0 +1,22 @@
+{
+ "_help": "Settings for THIS machine, used by the scripts. Copy as config.json (not uploaded to the repo). VIDEOCLIP_* environment variables win over this.",
+ "comfy_url": "http://127.0.0.1:8188",
+ "acemusic_url": "http://127.0.0.1:23765",
+ "ffmpeg": "",
+ "ffprobe": "",
+ "acemusic": "",
+ "gpu_lock": "~/.videoclip/gpu.lock",
+ "chunk_ff": true,
+ "viewer_port": 8792,
+ "viewer_host": "127.0.0.1",
+ "models": {
+  "unet_image": "minimax_h3_image_pruned_int8_convrot.safetensors",
+  "unet_video": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+  "lora_turbo": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+  "upscaler": "minimax_h3_latent_upscaler_3d_conv_v1_fp16.safetensors",
+  "text_encoder": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+  "vae_image": "minimax_h3_image_vae_fp16.safetensors",
+  "vae_video": "minimax_h3_video_vae_fp16.safetensors",
+  "vae_audio": "minimax_h3_audio_vae_fp32.safetensors"
+ }
+}

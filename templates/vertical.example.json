@@ -1,0 +1,9 @@
+{
+ "_help": "Per shot: x from 0 to 1 (centre of the 9:16 window), [a,b] smooth pan, [[p,x],...] keys, {\"x\":..,\"width\":f} wider strip over a blurred background, or {\"own\",\"own_final\",\"in\"} for a vertical take of its own. Static or a single smooth pan; never jumps or back-and-forth.",
+ "p01": 0.5,
+ "p02": 0.46,
+ "p03": [
+  0.35,
+  0.6
+ ]
+}

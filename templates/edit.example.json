@@ -1,0 +1,24 @@
+{
+ "_help": "Per shot: a number (in-point, in seconds, in the clip) or {in, speed, reverse, lift, zoom}. lift: px at the 768-high scale (+-103), [a,b] or [[p,v],...]. zoom: {\"from\":[cx,cy,z],\"to\":[cx,cy,z]} or keys. See references/08-edit.md.",
+ "p01": 0.4,
+ "p02": {
+  "in": 0.2,
+  "lift": 40
+ },
+ "p03": {
+  "in": 1.0,
+  "speed": 1.5,
+  "zoom": {
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.45,
+    0.45,
+    1.15
+   ]
+  }
+ }
+}

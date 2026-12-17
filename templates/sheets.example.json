@@ -1,0 +1,57 @@
+{
+ "_help": "Character, place and object sheets used by storyboard_jobs.py and clips_jobs.py. {n} = where the image goes. type: person | group | creature | object | place | pose (place and pose do not go to the video). sings: the vocals.py (--names) label of that voice; register: low | high.",
+ "image_style": "Live-action film still, photorealistic, shot on anamorphic lenses, fine film grain, real location, practical costumes and props, natural skin texture, grounded and serious tone, naturalistic colour grade with soft filmic contrast (no HDR look, no oversaturation, no painterly or illustrated rendering). ",
+ "image_suffix": " Wide cinematic composition with the main action in the middle horizontal band of the frame. One single full-frame photograph, not a character sheet, not a collage, no split panels. No text, letters, captions, labels, watermarks or borders.",
+ "image_size": [
+  2688,
+  1536
+ ],
+ "video_style": "The target video is a photorealistic live-action film shot with an anamorphic lens and fine film grain, natural colours.",
+ "music": "A slow, solemn orchestral bed with low strings.",
+ "music_vocal": "A slow orchestral piece with low strings and a deep drum pulse, supporting the voice without covering it.",
+ "sung_language": "English",
+ "sheets": {
+  "KEEPER": {
+   "file": "shots/concepts/p01-keeper__11.png",
+   "type": "person",
+   "sings": "man",
+   "register": "low",
+   "description": "the old lighthouse keeper from the character sheet {n} (same face, white beard, navy wool jumper, yellow oilskin coat)",
+   "short": "the keeper",
+   "voice": "a deep, warm baritone voice",
+   "pronouns": [
+    "he",
+    "his"
+   ]
+  },
+  "SIREN": {
+   "file": "shots/concepts/p02-siren__11.png",
+   "type": "person",
+   "sings": "woman",
+   "register": "high",
+   "description": "the woman from the character sheet {n} (same face, long dark wet hair, grey-green scaled dress)",
+   "short": "the woman",
+   "voice": "a clear, soaring soprano voice",
+   "pronouns": [
+    "she",
+    "her"
+   ]
+  },
+  "GULLS": {
+   "file": "shots/concepts/p07-gulls__11.png",
+   "type": "group",
+   "description": "seagulls like those in {n}",
+   "short": "the seagulls"
+  },
+  "LIGHTHOUSE": {
+   "file": "shots/concepts/e01-lighthouse__11.png",
+   "type": "place",
+   "description": "the lighthouse and the rocky cape exactly as in {n}",
+   "short": "the lighthouse"
+  },
+  "NIGHT": {
+   "file": null,
+   "description": "Night: deep blue sky, the lighthouse beam sweeping through light sea mist."
+  }
+ }
+}

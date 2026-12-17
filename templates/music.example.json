@@ -1,0 +1,27 @@
+{
+ "_help": "Variants for scripts/music.py. duration 0 = ACE Music chooses it (it ends properly).",
+ "name": "trailer-music",
+ "duration": 0,
+ "variants": [
+  {
+   "seed": 101,
+   "style": "Orchestral epic chorus, slow build, big drums, final hit",
+   "lyrics": "[Instrumental]"
+  },
+  {
+   "seed": 102,
+   "style": "Orchestral epic chorus, slow build, big drums, final hit",
+   "lyrics": "[Instrumental]"
+  },
+  {
+   "seed": 103,
+   "style": "Same piece played as one take",
+   "cover": "audio/trailer/demo.wav"
+  },
+  {
+   "retake": 1,
+   "at": 12.0,
+   "seed": 104
+  }
+ ]
+}

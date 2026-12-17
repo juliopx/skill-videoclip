@@ -1,0 +1,24 @@
+{
+ "01-characters": {
+  "title": "Characters",
+  "images": [
+   [
+    "shots/concepts/p01-keeper__11.png",
+    "The keeper"
+   ],
+   [
+    "shots/concepts/p02-siren__11.png",
+    "The siren"
+   ]
+  ]
+ },
+ "02-environments": {
+  "title": "Environments",
+  "images": [
+   [
+    "shots/concepts/e01-lighthouse__11.png",
+    "The lighthouse"
+   ]
+  ]
+ }
+}

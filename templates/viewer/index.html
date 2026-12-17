@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0d0b09">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Music video · production notebook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0b09'/%3E%3Cpath d='M16 5l9 11-9 11-9-11z' fill='none' stroke='%23c8a25a' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+<a class="skip" href="#song">Skip to the song</a>
+
+<nav class="nav" aria-label="Sections">
+  <a class="nav-brand" href="#top" aria-label="Top"><span class="diamond" aria-hidden="true"></span><span id="nav-title">Music video</span></a>
+  <ul class="nav-list">
+    <li><a href="#song" data-nav="song">Song</a></li>
+    <li><a href="#concepts" data-nav="concepts">Concepts <span class="nav-num" data-count="concepts"></span></a></li>
+    <li><a href="#experiments" data-nav="experiments">Experiments <span class="nav-num" data-count="experiments"></span></a></li>
+    <li><a href="#storyboard" data-nav="storyboard">Storyboard <span class="nav-num" data-count="storyboard"></span></a></li>
+    <li><a href="#edit" data-nav="edit">Edit <span class="nav-num" data-count="edit"></span></a></li>
+    <li><a href="#log" data-nav="log">Log <span class="nav-num" data-count="log"></span></a></li>
+  </ul>
+</nav>
+
+<main>
+  <header id="top" class="header wrap">
+    <p class="kicker">Production notebook</p>
+    <h1 class="title"><span id="main-title">Music video</span> <span class="title-sub" id="title-sub">music video</span></h1>
+    <p class="now" id="now">Loading the project status…</p>
+    <p class="meta-updated" id="updated" aria-live="polite"></p>
+    <p class="header-notes">
+      <button type="button" class="note-button note-button--general" id="note-general" data-note-key="general" data-note-code="General" data-note-title="General note"><span class="note-label">General note</span><span class="note-mark"></span></button>
+      <span class="notes-pending" id="notes-pending" aria-live="polite"></span>
+    </p>
+    <ol class="phases" id="phases" aria-label="Production phases"></ol>
+  </header>
+
+  <section id="song" class="section wrap" aria-labelledby="t-song">
+    <div class="section-head">
+      <p class="section-num">I</p>
+      <h2 id="t-song">The song</h2>
+      <p class="section-info" id="info-song"></p>
+      <button type="button" class="note-button note-button--section" data-note-key="section/song" data-note-code="Section" data-note-title="The song"><span class="note-label">Note</span><span class="note-mark"></span></button>
+    </div>
+    <p class="demo-notice" id="demo-notice" hidden>Demo: a simulated storyboard built from the existing concepts and experiments. None of this is in the project. <a href="./">Back to the real data</a></p>
+
+    <div class="animatic">
+      <div class="screen" id="screen" aria-label="Animatic">
+        <img class="screen-img" id="screen-img" alt="" hidden>
+        <video class="screen-video" id="screen-video" muted playsinline preload="auto"></video>
+        <video class="screen-video" id="screen-video-b" muted playsinline preload="auto"></video>
+        <div class="slate" id="slate">
+          <p class="slate-production" id="slate-title">Music video</p>
+          <dl class="slate-data">
+            <div><dt>Shot</dt><dd id="slate-shot">—</dd></div>
+            <div><dt>Section</dt><dd id="slate-section">Intro</dd></div>
+            <div><dt>Timecode</dt><dd id="slate-tc" class="tc">00:00.0</dd></div>
+          </dl>
+          <p class="slate-note" id="slate-note">The storyboard will come once the concepts are approved. This will be the animatic: every shot in its place in the song.</p>
+        </div>
+        <span class="corner e1" aria-hidden="true"></span><span class="corner e2" aria-hidden="true"></span>
+        <span class="corner e3" aria-hidden="true"></span><span class="corner e4" aria-hidden="true"></span>
+        <p class="screen-caption" id="screen-caption" hidden></p>
+        <button class="screen-fullscreen" id="screen-fullscreen" type="button" aria-label="Fullscreen" title="Fullscreen (F)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="ico-expand" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="ico-shrink" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg>
+        </button>
+      </div>
+
+      <div class="line">
+      <div class="overview" id="overview" role="slider" tabindex="0" aria-label="Position in the song" aria-valuemin="0" aria-valuemax="140" aria-valuenow="0" aria-valuetext="00:00">
+        <div class="overview-canvas" id="overview-canvas"></div>
+        <div class="overview-playhead" id="overview-playhead" aria-hidden="true"></div>
+      </div>
+
+      <div class="track" id="track" tabindex="-1">
+        <div class="track-canvas" id="track-canvas"></div>
+      </div>
+      <p class="track-help">Swipe the timeline; tap a line or a shot to jump to it.</p>
+      </div>
+
+      <div class="desk">
+        <div class="karaoke" id="karaoke" aria-live="off">
+          <p class="karaoke-who" id="karaoke-who">Intro</p>
+          <p class="karaoke-verse" id="karaoke-verse"><span class="karaoke-instrumental">Instrumental</span></p>
+          <p class="karaoke-next" id="karaoke-next"></p>
+        </div>
+
+        <div class="transport">
+          <button class="play-button" id="play-button" type="button" aria-label="Play" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="ico-play" d="M7 4.5v15l13-7.5z"/><g class="ico-pause"><rect x="6" y="4.5" width="4" height="15"/><rect x="14" y="4.5" width="4" height="15"/></g></svg>
+          </button>
+          <div class="transport-time">
+            <span class="tc" id="current-time">00:00.0</span>
+            <span class="tc dim" id="time-total">/ 02:19.9</span>
+          </div>
+          <p class="transport-section" id="transport-section">Intro</p>
+        </div>
+
+        <div class="current-shot" id="current-shot" hidden></div>
+
+        <ul class="legend" aria-label="Who sings">
+          <li><span class="swatch who-man"></span>He</li>
+          <li><span class="swatch who-woman"></span>She</li>
+          <li><span class="swatch who-both"></span>Both</li>
+          <li><span class="swatch who-unsure"></span>Unsure</li>
+        </ul>
+      </div>
+    </div>
+
+    <audio id="audio" preload="metadata"></audio>
+  </section>
+
+  <section id="concepts" class="section wrap" aria-labelledby="t-concepts">
+    <div class="section-head">
+      <p class="section-num">II</p>
+      <h2 id="t-concepts">Concepts</h2>
+      <p class="section-info" id="info-concepts"></p>
+      <button type="button" class="note-button note-button--section" data-note-key="section/concepts" data-note-code="Section" data-note-title="Concepts"><span class="note-label">Note</span><span class="note-mark"></span></button>
+    </div>
+    <div id="concepts-body"></div>
+  </section>
+
+  <section id="experiments" class="section wrap" aria-labelledby="t-experiments">
+    <div class="section-head">
+      <p class="section-num">III</p>
+      <h2 id="t-experiments">Experiments</h2>
+      <p class="section-info" id="info-experiments"></p>
+      <button type="button" class="note-button note-button--section" data-note-key="section/experiments" data-note-code="Section" data-note-title="Experiments"><span class="note-label">Note</span><span class="note-mark"></span></button>
+    </div>
+    <div id="experiments-body"></div>
+  </section>
+
+  <section id="storyboard" class="section wrap" aria-labelledby="t-storyboard">
+    <div class="section-head">
+      <p class="section-num">IV</p>
+      <h2 id="t-storyboard">Storyboard</h2>
+      <p class="section-info" id="info-storyboard"></p>
+      <button type="button" class="note-button note-button--section" data-note-key="section/storyboard" data-note-code="Section" data-note-title="Storyboard"><span class="note-label">Note</span><span class="note-mark"></span></button>
+    </div>
+    <div id="storyboard-body"></div>
+  </section>
+
+  <section id="edit" class="section wrap" aria-labelledby="t-edit">
+    <div class="section-head">
+      <p class="section-num">V</p>
+      <h2 id="t-edit">Edit</h2>
+      <p class="section-info" id="info-edit"></p>
+      <button type="button" class="note-button note-button--section" data-note-key="section/edit" data-note-code="Section" data-note-title="Edit"><span class="note-label">Note</span><span class="note-mark"></span></button>
+    </div>
+    <div id="edit-body"></div>
+  </section>
+
+  <section id="log" class="section wrap" aria-labelledby="t-log">
+    <div class="section-head">
+      <p class="section-num">VI</p>
+      <h2 id="t-log">Log</h2>
+      <p class="section-info" id="info-log"></p>
+    </div>
+    <ol class="log" id="log-body"></ol>
+  </section>
+
+  <footer class="footer wrap">
+    <p>Refreshes by itself every ten seconds. <span id="footer-connection"></span></p>
+  </footer>
+</main>
+
+<div class="mini" id="mini" hidden>
+  <button class="play-button play-button--mini" id="mini-play" type="button" aria-label="Pause">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path class="ico-play" d="M7 4.5v15l13-7.5z"/><g class="ico-pause"><rect x="6" y="4.5" width="4" height="15"/><rect x="14" y="4.5" width="4" height="15"/></g></svg>
+  </button>
+  <a class="mini-text" href="#song"><span class="mini-verse" id="mini-verse"></span><span class="tc mini-tc" id="mini-tc"></span></a>
+  <span class="mini-progress" id="mini-progress" aria-hidden="true"></span>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+  <div class="lightbox-bar">
+    <p class="lightbox-counter tc" id="lightbox-counter"></p>
+    <div class="lightbox-actions">
+      <button class="text-button" id="lightbox-notes" type="button" aria-pressed="false" aria-controls="notes-panel">Notes<span class="lightbox-notes-n" id="lightbox-notes-n"></span></button>
+      <a class="text-button" id="lightbox-original" href="#" target="_blank" rel="noopener">View original</a>
+      <button class="icon-button" id="lightbox-zoom" type="button" aria-label="Zoom in">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M10.5 7.5v6M7.5 10.5h6"/></svg>
+      </button>
+      <button class="icon-button" id="lightbox-close" type="button" aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="lightbox-stage" id="lightbox-stage">
+    <img class="lightbox-img" id="lightbox-img" alt="" draggable="false">
+    <p class="lightbox-loading" id="lightbox-loading" hidden>Loading…</p>
+  </div>
+  <button class="lightbox-arrow lightbox-arrow--prev" id="lightbox-prev" type="button" aria-label="Previous">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg>
+  </button>
+  <button class="lightbox-arrow lightbox-arrow--next" id="lightbox-next" type="button" aria-label="Next">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg>
+  </button>
+  <div class="lightbox-footer">
+    <p class="lightbox-code" id="lightbox-code"></p>
+    <h2 class="lightbox-title" id="lightbox-title"></h2>
+    <p class="lightbox-meta" id="lightbox-meta"></p>
+    <details class="lightbox-prompt" id="lightbox-prompt" hidden>
+      <summary>Prompt</summary>
+      <p id="lightbox-prompt-text"></p>
+    </details>
+  </div>
+</div>
+
+<aside class="notes-panel" id="notes-panel" aria-label="Notes" hidden>
+  <div class="notes-head">
+    <div class="notes-context">
+      <p class="notes-code" id="notes-code"></p>
+      <h2 class="notes-title" id="notes-title"></h2>
+      <p class="notes-detail" id="notes-detail"></p>
+      <p class="notes-about" id="notes-about" hidden><img id="notes-about-img" alt="" width="64" height="36"><span><span class="notes-about-label">About</span><span id="notes-about-name"></span></span></p>
+    </div>
+    <button class="icon-button" id="notes-close" type="button" aria-label="Close notes">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+  </div>
+  <div class="notes-list" id="notes-list" aria-live="polite"></div>
+  <form class="notes-form" id="notes-form">
+    <div class="notes-verdict" role="group" aria-label="Verdict">
+      <button type="button" class="notes-vote" data-verdict="ok" aria-pressed="false">OK</button>
+      <button type="button" class="notes-vote" data-verdict="change" aria-pressed="false">Change</button>
+    </div>
+    <textarea id="notes-text" rows="3" maxlength="2000" placeholder="What would you change…" aria-label="Note text"></textarea>
+    <p class="notes-error" id="notes-error" role="alert" hidden></p>
+    <div class="notes-submit">
+      <span class="notes-help" id="notes-help">Cmd or Ctrl + Enter to send</span>
+      <button type="submit" class="text-button notes-send" id="notes-send">Send</button>
+    </div>
+  </form>
+</aside>
+
+<script src="viewer.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+{
+ "_help": "Project settings. Copy to plan/project.json (new_project.py does it). Anything missing takes the default from scripts/common.py.",
+ "title": "The Lighthouse Song",
+ "short_title": "THE LIGHTHOUSE",
+ "audio": {
+  "song": "audio/song.wav",
+  "listen": "audio/song.mp3",
+  "vocals": "audio/vocals.wav"
+ },
+ "song": {
+  "duration": 139.9,
+  "bar": {
+   "start": 12.0,
+   "duration": 1.985,
+   "bpm": 120.9
+  },
+  "sections": [
+   {
+    "id": "intro",
+    "name": "Intro",
+    "start": 0.0,
+    "end": 20.2
+   },
+   {
+    "id": "verse1",
+    "name": "Verse 1",
+    "start": 20.2,
+    "end": 34.1,
+    "who": "man"
+   },
+   {
+    "id": "chorus1",
+    "name": "Chorus 1",
+    "start": 36.0,
+    "end": 50.9
+   }
+  ],
+  "markers": [
+   {
+    "t": 12.0,
+    "text": "Orchestra hit"
+   }
+  ]
+ },
+ "video": {
+  "fps": 24,
+  "fast": [
+   1344,
+   768
+  ],
+  "final": [
+   2560,
+   1440
+  ],
+  "aspect": 2.39,
+  "skip_start": 3,
+  "skip_start_sung": 2
+ },
+ "concepts": {
+  "categories": [
+   {
+    "prefix": "p",
+    "up_to": 6,
+    "id": "leads",
+    "name": "Leads"
+   },
+   {
+    "prefix": "p",
+    "id": "supporting",
+    "name": "Supporting"
+   },
+   {
+    "prefix": "e",
+    "id": "environments",
+    "name": "Environments"
+   },
+   {
+    "prefix": "o",
+    "id": "objects",
+    "name": "Objects"
+   }
+  ]
+ },
+ "comfy": {
+  "prefix": "vc_"
+ },
+ "title_font": null,
+ "text": {
+  "call": "FULL MUSIC VIDEO ON YOUTUBE",
+  "watch": "WATCH IT ON YOUTUBE",
+  "search": "Search \"{title}\""
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "_help": "Trailer cuts in order. See scripts/trailer.py and references/10-release.md.",
+ "music": "audio/trailer/trailer-music-03-short.wav",
+ "music_start": 0,
+ "call": 0,
+ "cuts": [
+  {
+   "black": 0.5
+  },
+  {
+   "shot": "p01",
+   "in": 0.4,
+   "duration": 2.0,
+   "fade_in": 0.5
+  },
+  {
+   "shot": "p03",
+   "in": 1.0,
+   "duration": 1.2
+  },
+  {
+   "card": "COMING SOON",
+   "duration": 1.5,
+   "fade_in": 0.3
+  },
+  {
+   "image": "artwork/title-3d.png",
+   "image_v": "artwork/title-3d-vertical.png",
+   "duration": 2.5,
+   "fade_out": 0.0
+  },
+  {
+   "card": "PREMIERES JANUARY 1",
+   "duration": 2.0,
+   "fade_in": 0.6
+  }
+ ]
+}

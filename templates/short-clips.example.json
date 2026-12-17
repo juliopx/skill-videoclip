@@ -1,0 +1,22 @@
+{
+ "_help": "Recipes for short_clip.py. a/b: first and last shot; tail: frames the last shot is extended; outro: ends with the vertical title.",
+ "vertical_title": {
+  "preview": "shots/vertical/p40v__11.mp4",
+  "final": "shots/vertical/final/p40v-final__11.mp4"
+ },
+ "clips": {
+  "chorus-1": {
+   "a": "p02",
+   "b": "p09",
+   "tail": 4,
+   "outro": true
+  },
+  "final": {
+   "a": "p30",
+   "b": "p39",
+   "tail": 0,
+   "outro": false,
+   "fade": 0.15
+  }
+ }
+}

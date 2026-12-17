@@ -1,0 +1,57 @@
+[
+ {
+  "id": "p01",
+  "start": 0.0,
+  "end": 4.2,
+  "section": "intro",
+  "title": "The lighthouse at night",
+  "description": "Aerial shot of the cape; the lighthouse beam sweeps the mist.",
+  "camera": "Drone, slow orbit",
+  "image": "Aerial view of @LIGHTHOUSE at night. @NIGHT",
+  "video": {
+   "f": "the lighthouse on its cape seen from the air at night, its beam cutting the mist",
+   "s": "the drone circles the lighthouse while its beam sweeps the sea.",
+   "a": "The lighthouse beam sweeps slowly across the sea mist; waves break white on the rocks below.",
+   "c": "drone:orbit to the left around the lighthouse",
+   "snd": "Wind, distant surf, a low foghorn.",
+   "aerial": true,
+   "hands": false
+  }
+ },
+ {
+  "id": "p02",
+  "start": 4.2,
+  "end": 8.9,
+  "section": "verse1",
+  "title": "The keeper sings",
+  "lipsync": [
+   "KEEPER"
+  ],
+  "description": "Close-up of the keeper on the gallery, singing.",
+  "camera": "Static, very slow push toward the face",
+  "image": "Close-up of @KEEPER on the lighthouse gallery at night, the lamp glowing behind him. @NIGHT",
+  "video": {
+   "f": "the keeper in close-up on the gallery, mouth closed, the lamp glowing behind",
+   "s": "the keeper sings the first lines to the sea.",
+   "a": "@KEEPER looks out to sea. @SING His hands stay on the iron rail.",
+   "c": "slow:forward move toward his face",
+   "snd": "Wind and surf below."
+  }
+ },
+ {
+  "id": "p03",
+  "start": 8.9,
+  "end": 11.2,
+  "section": "verse1",
+  "title": "The gulls",
+  "image": "@GULLS perched on the gallery rail of @LIGHTHOUSE, the keeper's yellow coat out of focus behind. @NIGHT",
+  "video": {
+   "f": "seagulls on the iron rail, a blurred yellow coat behind",
+   "s": "the gulls take off one by one.",
+   "a": "@GULLS take off one by one into the mist, wings beating.",
+   "c": "STATIC",
+   "snd": "Gull cries, wing flaps, wind.",
+   "hands": false
+  }
+ }
+]
